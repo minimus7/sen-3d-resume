@@ -214,7 +214,7 @@ function WorkDetail({
 }
 
 export default function Works({ lang, innerRef }: { lang: 'en' | 'zh'; innerRef: Ref<HTMLElement> }) {
-  const data = WORKS[lang]
+  const data = WORKS
   const sections = data.sections
   const count = sections.length
 

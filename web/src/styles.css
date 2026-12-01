@@ -70,6 +70,16 @@ canvas {
   z-index: 10;
 }
 
+.site-credit {
+  padding: 48px 16px 32px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.site-credit a {
+  color: var(--ink);
+}
+
 /* 固定磨砂右轨：上/右/下溢出屏幕外（无可见边），仅左缘柔化淡入场景；
    blur 取背后的场景，文字在 .content(z10) 之上保持清晰 */
 .glass-rail {
@@ -390,7 +400,7 @@ canvas {
 }
 
 .tl-entry:last-child {
-  /* 末条（zooop）尾部空间：与 .resume 底部 padding 合计约 70vh，
+  /* 末条尾部空间：与 .resume 底部 padding 合计约 70vh，
      使滚到底时末条顶部正好停在视口 30vh（NODE_LINE）处、动画走满第 250 帧 */
   padding-bottom: 38vh;
 }
@@ -427,7 +437,7 @@ canvas {
   color: var(--ink);
 }
 
-/* HOTSAR / 坏打印机 logo：黑色线稿放在米色卡片上，保证可见且保留品牌原色 */
+/* 条目 logo：放在卡片底上，保证深色线稿可见 */
 .tl-logo-chip {
   flex: none;
   display: inline-flex;
@@ -544,24 +554,6 @@ canvas {
   border-color: rgba(244, 241, 234, 0.4);
   background: rgba(244, 241, 234, 0.06);
   transform: translateY(-2px);
-}
-
-/* ZOOOP 动态 logo */
-.zooop-logo-link {
-  pointer-events: auto;
-  display: inline-flex;
-  color: var(--ink);
-  transition: color 0.2s ease;
-}
-
-.zooop-logo-link:hover {
-  color: #ffd9b3;
-}
-
-.zooop-logo {
-  display: block;
-  height: 20.8px;
-  width: auto;
 }
 
 /* 中文履历：行距放宽一点更耐读 */
